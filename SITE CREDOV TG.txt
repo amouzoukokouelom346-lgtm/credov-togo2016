@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREDOV-TOGO</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(90deg, #0f9b0f, #fceabb);
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.header img {
+    width: 80px;
+}
+
+/* NAV */
+.nav {
+    background: #0a3d62;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    background: #1e3799;
+}
+
+/* HERO */
+.hero {
+    background: url('credov-banner.jpg') center/cover no-repeat;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 32px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #0a3d62;
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+/* FOOTER */
+.footer {
+    background: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <img src="logo.png" alt="logo">
+    <h1>CREDOV-TOGO</h1>
+    <p>Centre de Redynamisation pour le Développement Organisationnel Viable</p>
+</div>
+
+<!-- MENU -->
+<div class="nav">
+    <a href="#">Accueil</a>
+    <a href="#services">Services</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Dynamiser aujourd’hui,<br>développer durablement demain</h1>
+    <p>Accompagnement professionnel et solutions innovantes</p>
+</div>
+
+<!-- SERVICES -->
+<div class="section" id="services">
+    <h2>Nos Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Conseil</h3>
+            <p>Accompagnement des entreprises et organisations</p>
+        </div>
+
+        <div class="card">
+            <h3>Formation</h3>
+            <p>Renforcement des capacités professionnelles</p>
+        </div>
+
+        <div class="card">
+            <h3>Organisation</h3>
+            <p>Gestion et structuration organisationnelle</p>
+        </div>
+
+        <div class="card">
+            <h3>WiFi Zone</h3>
+            <p>Accès Internet rapide et sécurisé</p>
+        </div>
+    </div>
+</div>
+
+<!-- A PROPOS -->
+<div class="section" id="apropos">
+    <h2>À propos</h2>
+    <p>
+        CREDOV-TOGO est une structure spécialisée dans le développement organisationnel,
+        la formation et l'accompagnement stratégique des entreprises et institutions.
+    </p>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+    <h2>Contact</h2>
+    <p>📍 Lomé – Togo</p>
+    <p>📞 +228 70 40 22 65 / 90 11 73 99</p>
+    <p>📧 credov2016@gmail.com</p>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>RCCM : TG-LOM 2016 A 4986 | NIF : 1000851785</p>
+    <p>© 2026 CREDOV-TOGO - Tous droits réservés</p>
+</div>
+
+</body>
+</html>
